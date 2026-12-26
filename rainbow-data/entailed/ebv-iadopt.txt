@@ -5,11 +5,11 @@ Used rules artifacts:
 http://defs-dev.opengis.net/ogc-na/definitions/profiles/resources/skos_shared_shacl.ttl
  - http://www.opengis.net/def/metamodel/profiles/skos_shared
  - http://www.opengis.net/def/metamodel/profiles/skos_shared?_profile=shacl&_mediatype=text/turtle
-=== skos_ogc (http://www.opengis.net/def/metamodel/profiles/skos_conceptscheme_ogc) ===
+=== vocprez (http://www.opengis.net/def/metamodel/profiles/vocprez_ogc) ===
 Validation Report
 Conforms: True
 
-=== vocprez (http://www.opengis.net/def/metamodel/profiles/vocprez_ogc) ===
+=== skos_ogc (http://www.opengis.net/def/metamodel/profiles/skos_conceptscheme_ogc) ===
 Validation Report
 Conforms: True
 
